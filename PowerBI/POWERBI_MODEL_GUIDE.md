@@ -2,7 +2,7 @@
 
 ## Current status
 
-A valid Power BI Desktop report is saved at `PowerBI/Amazon_India_Sales_Dashboard.pbix`. It contains the `Amazon Sales` fact table, a marked `Calendar` date table, the active one-to-many date relationship, six KPI measures, and all four requested report pages. Date range, Category, Ship_State, and Order_Status slicers are synchronized across the four pages. Category filtering and clear-filter behavior were checked. The PBIX was exported to a four-page PDF; the PNG is a 120-dpi raster of the Executive Overview PDF page. Product-level ranking, return/cancellation rate cards, and state-profit visuals remain follow-up enhancements.
+The Power BI Desktop report is saved at `PowerBI/Amazon_India_Sales_Dashboard.pbix`. It contains the `Amazon Sales` fact table, a marked `Calendar` date table, the active one-to-many date relationship, six KPI measures, and all four requested report pages. Date range, Category, Ship_State, and Order_Status slicers are synchronized across the four pages. Category filtering and clear-filter behavior were checked. Product-level ranking, return/cancellation rate cards, and state-profit visuals remain follow-up enhancements. The Power BI PDF/PNG exports are not included in the repository; the separate analysis report at `Reports/Amazon_India_Sales_Analysis_Report.pdf` is not a dashboard export.
 
 ## Source and model
 
@@ -61,3 +61,7 @@ Use a consistent title band, restrained accessible colors, clear labels, INR/per
 ## Validate the report
 
 Before saving, check that grand totals agree with the source CSV: 10,000 orders/rows; sales ₹155,789,893.89; profit ₹33,167,008.49; 24,926 units; AOV ₹15,578.99; margin 21.29%. Status count reference: Delivered 8,147; Shipped 868; Cancelled 500; Returned 485. If a slicer is active, clear it before comparing overall totals. Ensure each status count sums to 10,000 and monthly visuals sort chronologically.
+
+## Optional export
+
+If you need a visual review copy, export the report from Power BI Desktop using **File > Export > Export to PDF**. Save exports in a clearly named location and update the README/audit if you add them to the repository. Keep `Reports/Amazon_India_Sales_Analysis_Report.pdf` separate; it is the analysis report, not a Power BI export.
