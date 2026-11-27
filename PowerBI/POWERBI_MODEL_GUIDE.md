@@ -61,15 +61,3 @@ Use a consistent title band, restrained accessible colors, clear labels, INR/per
 ## Validate the report
 
 Before saving, check that grand totals agree with the source CSV: 10,000 orders/rows; sales ₹155,789,893.89; profit ₹33,167,008.49; 24,926 units; AOV ₹15,578.99; margin 21.29%. Status count reference: Delivered 8,147; Shipped 868; Cancelled 500; Returned 485. If a slicer is active, clear it before comparing overall totals. Ensure each status count sums to 10,000 and monthly visuals sort chronologically.
-
-## Save, screenshot, and PDF export
-
-The delivered files are `PowerBI/Amazon_India_Sales_Dashboard.pbix`, `screenshots/dashboard.pdf`, and `screenshots/dashboard.png`. The PDF was exported from Power BI Desktop and contains four pages. The PNG is a 120-dpi raster of PDF page 1 (Executive Overview), not a screenshot of the editor.
-
-To regenerate after report edits:
-
-1. Save the PBIX at `PowerBI/Amazon_India_Sales_Dashboard.pbix`.
-2. Use **File > Export > Export to PDF** to refresh `screenshots/dashboard.pdf`.
-3. Rasterize the first page at 120 dpi to refresh `screenshots/dashboard.png`.
-4. Reopen the PBIX and exported PDF/PNG to confirm they are valid and legible.
-The existing `Reports/Amazon_India_Sales_Analysis_Report.pdf` is a separate analysis report and must be preserved; it is not a substitute for the Power BI export.
