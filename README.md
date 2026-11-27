@@ -33,12 +33,11 @@ Open the file in Power BI Desktop. Use the report page tabs and slicers to explo
 
 The tracked report is a partial implementation of the broader analysis. Product-level rankings, return and cancellation rate cards, and state-wise profit visuals are not included.
 
-### Report exports and analysis PDF
+### Analysis report
 
-- Power BI exports: `screenshots/dashboard.png` and `screenshots/dashboard.pdf`
-- Separate analysis report: `Reports/Amazon_India_Sales_Analysis_Report.pdf`
-
-The screenshot and dashboard PDF are existing Power BI exports; they were not regenerated as part of the README update. The analysis report PDF is a separate document, not a Power BI export.
+The separate analysis report is available at
+`Reports/Amazon_India_Sales_Analysis_Report.pdf`. It is a project analysis
+report, not an export of the Power BI dashboard.
 
 ## Objective and data source
 
@@ -160,9 +159,6 @@ Documentation/
   DATA_DICTIONARY.md
   PROJECT_OVERVIEW.md
   PROJECT_AUDIT.md
-screenshots/
-  dashboard.pdf
-  dashboard.png
 Reports/
   Amazon_India_Sales_Analysis_Report.pdf
 README.md
