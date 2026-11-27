@@ -12,8 +12,8 @@ Delivered Orders = CALCULATE([Total Orders], 'Amazon Sales'[Order_Status] = "Del
 Shipped Orders = CALCULATE([Total Orders], 'Amazon Sales'[Order_Status] = "Shipped")
 Returned Orders = CALCULATE([Total Orders], 'Amazon Sales'[Order_Status] = "Returned")
 Cancelled Orders = CALCULATE([Total Orders], 'Amazon Sales'[Order_Status] = "Cancelled")
-Return Rate % = DIVIDE([Returned Orders], [Total Orders], 0)
-Cancellation Rate % = DIVIDE([Cancelled Orders], [Total Orders], 0)
+Return Rate % = DIVIDE([Returned Orders], CALCULATE([Total Orders], REMOVEFILTERS('Amazon Sales'[Order_Status])), 0)
+Cancellation Rate % = DIVIDE([Cancelled Orders], CALCULATE([Total Orders], REMOVEFILTERS('Amazon Sales'[Order_Status])), 0)
 
 Calendar = ADDCOLUMNS(CALENDAR(MIN('Amazon Sales'[Order_Date]), MAX('Amazon Sales'[Order_Date])),
     "Year", YEAR([Date]),
